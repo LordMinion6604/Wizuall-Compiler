@@ -1,0 +1,2 @@
+LOAD output.txt
+BAR FREQUENCY
